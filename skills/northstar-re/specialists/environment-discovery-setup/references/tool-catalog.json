@@ -373,6 +373,21 @@
     "acquisition": "Follow setup runbook; validate exact package and publisher before installing."
   },
   {
+    "id": "procexp",
+    "name": "Process Explorer",
+    "executables": [
+      "procexp.exe",
+      "procexp64.exe"
+    ],
+    "group": "debugging",
+    "official_url": "https://learn.microsoft.com/sysinternals/downloads/process-explorer",
+    "version_args": [],
+    "verification": "Optional trusted diagnostic; inspect loaded modules and handles of owned processes only.",
+    "kind": "application",
+    "documentation_url": "https://learn.microsoft.com/sysinternals/downloads/process-explorer",
+    "acquisition": "Installed via winget (Microsoft Sysinternals publisher); verify publisher and run against owned processes."
+  },
+  {
     "id": "sandbox",
     "name": "Windows Sandbox",
     "executables": [
@@ -643,7 +658,19 @@
     ],
     "verification": "Open sanitized offline synthetic capture; no live capture by default.",
     "kind": "application",
-    "acquisition": "Confirm exact source, publisher, compatibility and scoped approval; no automatic installation."
+    "acquisition": "Installed via winget (Wireshark Foundation); TShark 4.6.10 verified; capture requires the Npcap driver entry below."
+  },
+  {
+    "id": "npcap",
+    "name": "Npcap packet capture driver",
+    "executables": [],
+    "group": "network",
+    "official_url": "https://npcap.com/dist/",
+    "documentation_url": "https://npcap.com/guide/",
+    "version_args": [],
+    "verification": "Driver component for Wireshark/TShark live capture; verify installed service and SHA-256 from the official dist page before use; local capture of owned traffic only.",
+    "kind": "application",
+    "acquisition": "Official npcap.com installer only; hash-verify against the published digest; elevation required."
   },
   {
     "id": "tshark",
@@ -1190,14 +1217,20 @@
   {
     "id": "dotnet-diagnostics",
     "name": ".NET diagnostics",
-    "executables": [],
+    "executables": [
+      "dotnet-counters.exe",
+      "dotnet-trace.exe",
+      "dotnet-dump.exe"
+    ],
     "group": "engineering-v7",
     "official_url": "https://learn.microsoft.com/dotnet/core/diagnostics/",
-    "version_args": [],
-    "verification": "Collect counters only from owned local test process; avoid secrets and dumps by default.",
-    "kind": "reference",
+    "version_args": [
+      "--version"
+    ],
+    "verification": "Installed as dotnet global tools 10.0.750501; collect counters only from owned local test process; avoid secrets and dumps by default.",
+    "kind": "application",
     "documentation_url": "https://learn.microsoft.com/dotnet/core/diagnostics/",
-    "acquisition": "Review license, publisher, platform, release integrity and dependencies; use approved acquisition only. Reference/source entries are not standalone installed apps."
+    "acquisition": "Installed via dotnet tool install --global (official NuGet, Microsoft publisher); verify with --version against an owned process."
   },
   {
     "id": "json-schema",
