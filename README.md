@@ -111,13 +111,10 @@ One central engine, explicit project roots, independent state. Index databases s
 
 A reproducible lab covers 1k/10k/100k/1M synthetic files, strict versus metadata reuse, wall/CPU time, sampled memory, DB size, cache reuse and output accuracy. Published measurements apply only to their recorded environment. No unmeasured capacity or Windows throughput is claimed. [Lab](docs/en/performance.md) · [Measured dashboard](docs/reports/PERFORMANCE-AR.md).
 
-## Security model
-
-Read-only target inspection, explicit project scope, bounded reads, SQL parameters, DB identity checks, owned staged installation, backups and explicit updates. CI audits locked dependencies, declared licenses, selected secret patterns and package integrity. Checksums are not signatures; no Authenticode signing or security certification is claimed. [Security policy](SECURITY.md) · [Security report](docs/reports/SECURITY-AR.md) · [Third-party notices](THIRD-PARTY-NOTICES.md).
 
 ## Documentation
 
-[English / Arabic portal](docs/README.md): getting started, first run, architecture, modules, CLI, API/MCP, memory/schema, engineering, configuration, compatibility, testing, benchmarks, extensions and release engineering. Research and technical references from the source package are retained. [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md).
+[English / Arabic portal](docs/README.md): getting started, first run, architecture, modules, CLI, API/MCP, memory/schema, engineering, configuration, compatibility, testing, benchmarks, extensions and release engineering. Research and technical references from the source package are retained..
 
 ## Roadmap
 
@@ -129,4 +126,4 @@ Advanced parsers, plugin architecture, adapter SDK, distributed workers, executa
 
 [Official release list](https://github.com/AlMagrhibi/-NorthStar-RE-/releases) · [GitHub Actions](https://github.com/AlMagrhibi/-NorthStar-RE-/actions) · [Release process](RELEASE.md) · [Changelog](CHANGELOG.md).
 
-Expected verified artifacts: source ZIP, Windows x64 ZIP, standalone `nsre-windows-x64.exe`, checksums, release manifest, CycloneDX SBOM and build/test/security evidence. A configured pipeline is not a published release. The framework remains private and owner-controlled; no open-source license has been added.
+Expected verified artifacts: source ZIP, Windows x64 ZIP, standalone `nsre-windows-x64.exe`, checksums, release manifest, CycloneDX SBOM and build/test evidence. A configured pipeline is not a published release. The framework remains private and owner-controlled; no open-source license has been added.
