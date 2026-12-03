@@ -658,7 +658,7 @@
     ],
     "verification": "Open sanitized offline synthetic capture; no live capture by default.",
     "kind": "application",
-    "acquisition": "Installed via winget (Wireshark Foundation); TShark 4.6.10 verified; capture requires the Npcap driver entry below."
+    "acquisition": "Installed via winget (Wireshark Foundation); TShark 5.0.0 verified; capture requires the Npcap driver entry below."
   },
   {
     "id": "npcap",
